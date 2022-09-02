@@ -5,3 +5,5 @@
 # [codelab](https://dart.dev/codelabs)
 
 # [Effective Dart](https://dart.dev/guides/language/effective-dart)
+
+# [bootstrap](https://docs.flutter.dev/resources/bootstrap-into-dart)
