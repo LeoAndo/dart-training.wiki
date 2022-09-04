@@ -7,3 +7,7 @@
 # [Effective Dart](https://dart.dev/guides/language/effective-dart)
 
 # [bootstrap](https://docs.flutter.dev/resources/bootstrap-into-dart)
+
+# [overview](https://dart.dev/overview)
+
+# [language-tour](https://dart.dev/guides/language/language-tour)
